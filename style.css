@@ -22,7 +22,7 @@ header {
     border-radius: 7px;
     display: flex;
     gap: 32px;
-    border: 2px solid black;
+    border: 2px solid rgb(255, 255, 255);
     padding: 10px;
     box-shadow: -3px -2px 9px darkblue;
 }
@@ -71,8 +71,101 @@ header {
 }
 
 .contact-button {
+    border: 1px solid white;
+    text-decoration: none;
     padding: 11px 20px;
     border-radius: 7px;
-    background-color: #000000;
+    background-color: #12232313;
     color: white;
+}
+
+.home-section {
+    max-width: 1200px;
+    min-height: 620px;
+    margin: auto;
+    padding: 80px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.left-content {
+    max-width: 500px;
+}
+
+.span {
+    display: inline-block;
+    margin-bottom: 24px;
+    padding: 8px 14px;
+    border: 1px solid white;
+    border-radius: 25px;
+    background-color: white;
+    color: navy;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.home-section h1 {
+    margin-bottom: 24px;
+    color: white;
+    font-size: 50px;
+    font-weight: 700;
+    line-height: 1.05;
+}
+
+.home-section p {
+    margin-bottom: 24px;
+    color: white;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.05;
+}
+
+.home-buttons {
+    display: flex;
+    gap: 32px;
+}
+
+.project-button {
+    text-decoration: none;
+    border: 1px solid white;
+    border-radius: 10px;
+    padding: 12px;
+    background-color: navy;
+    color: white;
+}
+
+.right-content {
+    width: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.devesh-photo {
+    width: 100%;
+    min-height: 500px;
+    padding: 30px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.devesh-photo img{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.devesh-photo img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
 }
