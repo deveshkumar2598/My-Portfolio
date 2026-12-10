@@ -172,4 +172,36 @@ header {
 
 .about-section{
     padding: 120px 6%;
+    margin-bottom: 30px;
+}
+
+.about-label{
+    color: white;
+    font-size: 15px;
+    line-height: 1.05;
+    margin-bottom: 50px;
+}
+
+.about-label h2{
+    line-height: 3;
+    font-size: 32px;
+    letter-spacing: 1px;
+}
+
+.about-intro{
+    display: grid;
+    color: white;
+    line-height: 2.05;
+}
+
+.about-intro p{
+    margin-bottom: 30px;
+    font-size: 18px;
+    width: 460px;
+    text-align: justify;
+}
+
+.about-intro img{
+    display:grid;
+    width: 420px;
 }
