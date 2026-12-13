@@ -37,6 +37,7 @@ portfolio/
 
 🚧 Portfolio is currently under development.
 
+
 I am continuously improving the design, adding functionality, and learning new technologies.
 
 ## Future Improvements
